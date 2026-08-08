@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+     <title>PASSIVE PROFITS - Financial Book</title>
+     
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+     <meta name="description" content="">
+     <meta name="keywords" content="">
+     <meta name="author" content="">
+     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    
+	<!-- CSS LINKS -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous" rel="stylesheet">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css" rel="stylesheet">
+	<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+	<!-- Dir Locker Hna -->
+	
+	
+	
+	<!-- Dir Locker Hna -->
+
+     <!-- MAIN CSS -->
+     <style type="text/css">
+	     *{box-sizing:border-box}body{margin:0;padding:0;font-family:"Bricolage Grotesque",sans-serif}
+	     
+		 h2{font-weight:700}a{text-decoration:none;color:#1b1b1b}a:hover{text-decoration:none;color:#fff}.svg-img{position:absolute}section{padding:80px 0}#header{padding:0;margin:0;position:relative;padding-top:0}
+	     
+	     .custom-navbar{position:relative;width:100%;top:20px;text-align:center}.custom-navbar .navbar-brand{color:black;font-size:24px;font-family:steppeddemoregular;font-weight:700}
+	     
+	     #home{position:relative}.welco-me img{position:relative;width:100%;top:20px;left:50%;transform:translatex(-50%)}.welco-me .content{padding:50px 0;margin:0}.content h1{font-size:50px;font-weight:700}.content p{padding:20px 2px 20px 0;font-size:18px;line-height:1.7;color:#1b1b1b}button{border-radius:50px;color:#fff;padding:8px 40px;font-size:18px;font-weight:666;outline:0;transition:.5s;display:inline-block;background-color:#ff8066;margin:0 5px;border:0}#download{padding:8px 40px;border:0}.content #learnMore{padding:8px 20px;background:0;border:1px solid #ff8066;color:#1b1b1b}.content #learnMore:hover{background-color:#ff8066;border:0;color:#fff}button:hover{background-color:rgba(255,130,102,.73);outline:0}
+	     
+	     .about .about-svg-image{top:-100px;right:200px;transform:rotate(180deg);width:130%}.about h2{font-size:40px;font-family:tahoma,arial,sans-serif;padding:10px 0;margin:0}.about p{font-size:17px}.about .pull img{position:relative;width:90%;top:50px;left:50%;transform:translatex(-50%);box-shadow:2px 2px 10px rgba(0,0,0,.5)}
+	     
+	     footer .copyright p{position:absolute;width:100%;padding:20px;z-index:66;text-align:center;font-size:20px}footer svg{position:absolute}
+	     
+	     @media (max-width:767px){.push,.pull{margin:0}#header .section-bg{padding:0 0 30px}.header-svg-01-image{display:block}.header-svg-02-image{display:none}.welco-me img{top:-30px}footer{padding-top:100px}footer .copyright p{font-size:15px;margin-top:20%}section{padding:20px 0}}@media (min-width:768px){.welco-me img{width:130%;margin-top:10px}.about .push{position:relative;left:50%}.about .pull{position:relative;right:50%}.about .about-content{top:-10px}.about .pull img{position:relative;width:80%;top:0}.header-svg-01-image{display:none}.header-svg-02-image{display:block}.about .about-svg-image{right:750px;transform:rotate(30deg);width:100%;opacity:50%}footer{margin:0;padding:0}footer .copyright p{margin-top:30%}}
+     </style>
+
+</head>
+<body>
+
+	<!-- HEADER  -->
+	<section id="header" >
+	
+		<!-- HEADER IMAGES SVG  -->
+		<svg class="svg-img header-svg-01-image" viewBox="0 100 200 500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" id="blobSvg">
+		  <defs>
+		    <linearGradient id="gradient" x1="100%" y1="0%" x2="0%" y2="100%">
+		      <stop offset="0%" style="stop-color: #409E16;"></stop>
+		      <stop offset="100%" style="stop-color: #00C9A7;"></stop>
+		    </linearGradient>
+		  </defs>
+		  <path id="blob" d="M410,314Q352,378,277,418Q202,458,156,388Q110,318,86,238.5Q62,159,137.5,123Q213,87,295.5,88Q378,89,423,169.5Q468,250,410,314Z" fill="url(#gradient)"></path>
+		</svg>
+		
+		<img class="svg-img header-svg-02-image" src="https://drive.google.com/uc?id=1Nm74DlKacJhYQf6EpNW1vAFp4wzDcSlH">
+	
+		<!-- NAVBAR  -->
+		<div class="custom-navbar" >
+			<a href="#" class="navbar-brand" >PASSIVE PROFITS</a>
+		</div>
+		
+		
+		<!-- HERO  -->
+		<div id="home" class="home" >
+			<div class="welco-me" data-aos="fade-up">
+				<div class="container" >
+					<div class="row" >
+						
+						<div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+							<div class="content" >
+								<h1>Passive Profits, Rich Mind</h1>
+								<p>There’s nothing better than passive income, your way to riching.</p>
+								
+								
+								
+				<!-- CPA -->
+			<button onclick="" id="download">Download</button>
+								
+								
+								
+								<button id="learnMore"><a class="smoothscroll" href="#about">Read About</a></button>
+							</div>
+						</div>
+						
+						<div class="col-md-6 hero-img" data-aos="fade-up" data-aos-delay="30">
+							<img src="https://i.postimg.cc/nczxpfry/Bitcoin-Monochromatic.png" />
+						</div>
+						
+					</div>
+				</div>
+			</div>
+		</div>
+		
+	</section>
+	
+	<!-- ABOUT  -->
+	<section id="about" >
+		<div class="about" >
+			<div class="container" data-aos="fade-up">
+				<div class="row" >
+				
+					<!-- ABOUT IMAGES SVG  -->
+					<img class="svg-img about-svg-image" src="assets/images/svg/blob_11-4-90.svg">
+					
+					<div class="col-md-6 about-content push" data-aos="fade-up" data-aos-delay="30" >
+						<h2>About The Book</h2>
+						<p>There’s nothing better than passive income. With passive income channels, you’re not limited by how much money you can make because it’s not based on the time you put into it.</p>
+						<p class="description" >Instead, you build your income channel once and it goes on to make you money for years to come.</p>
+						<p>This report will show you exactly how you can start generating passive income from some of the top hands-free money making opportunities.</p>
+						<p>These passive income channels are based on proven, working strategies that have been responsible for generating thousands of dollars a month.</p>
+					
+					
+				<!-- CPA -->
+			<button onclick="" id="download"><a>Download</a></button>
+					
+					
+					</div>
+					
+					<div class="col-md-6 pull" data-aos="fade-up" data-aos-delay="30" >
+						<img src="https://i.postimg.cc/CxnVnCjJ/large-12316-01.jpg" >
+					</div>
+					
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- FOOTER  -->
+	<footer>
+
+		<div class="copyright" >
+			<p>&copy;Copyright <strong>Passive Profits</strong> All Right Reserved</p>
+		</div>
+		<svg max-height="500px"  xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320">
+			<path fill="#00cba9" fill-opacity="1" d="M0,0L24,26.7C48,53,96,107,144,117.3C192,128,240,96,288,101.3C336,107,384,149,432,138.7C480,128,528,64,576,58.7C624,53,672,107,720,133.3C768,160,816,160,864,160C912,160,960,160,1008,144C1056,128,1104,96,1152,80C1200,64,1248,64,1296,96C1344,128,1392,192,1416,224L1440,256L1440,320L1416,320C1392,320,1344,320,1296,320C1248,320,1200,320,1152,320C1104,320,1056,320,1008,320C960,320,912,320,864,320C816,320,768,320,720,320C672,320,624,320,576,320C528,320,480,320,432,320C384,320,336,320,288,320C240,320,192,320,144,320C96,320,48,320,24,320L0,320Z"></path>
+		</svg>
+	</footer>
+
+     <!-- SCRIPTS -->
+     
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+	<script src="https://cdn.usebootstrap.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+	<script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script>
+	<script src="https://unpkg.com/jquery.counterup@2.1.0/jquery.counterup.js"></script>
+	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+	<script>AOS.init();</script>
+	<script type="text/javascript">!(function($){"use strict";var scrolltoOffset=$("#header").outerHeight()-1;$(document).on("click",".nav-menu a, .mobile-nav a, .scrollto",function(e){if(location.pathname.replace(/^\//,"")==this.pathname.replace(/^\//,"")&&location.hostname==this.hostname){var target=$(this.hash);if(target.length){e.preventDefault();var scrollto=target.offset().top-scrolltoOffset;if($(this).attr("href")=="#header"){scrollto=0}$("html, body").animate({scrollTop:scrollto},1500,"easeInOutExpo");if($(this).parents(".nav-menu, .mobile-nav").length){$(".nav-menu .active, .mobile-nav .active").removeClass("active");$(this).closest("li").addClass("active")}if($("body").hasClass("mobile-nav-active")){$("body").removeClass("mobile-nav-active");$(".mobile-nav-toggle i").toggleClass("icofont-navigation-menu icofont-close");$(".mobile-nav-overly").fadeOut()}return !1}}});$(document).ready(function(){if(window.location.hash){var initial_nav=window.location.hash;if($(initial_nav).length){var scrollto=$(initial_nav).offset().top-scrolltoOffset;$("html, body").animate({scrollTop:scrollto},1500,"easeInOutExpo")}}});var nav_sections=$("section");var main_nav=$(".nav-menu, .mobile-nav");$(window).on("scroll",function(){var cur_pos=$(this).scrollTop()+200;nav_sections.each(function(){var top=$(this).offset().top,bottom=top+$(this).outerHeight();if(cur_pos>=top&&cur_pos<=bottom){if(cur_pos<=bottom){main_nav.find("li").removeClass("active")}main_nav.find("a[href=\"#"+$(this).attr("id")+"\"]").parent("li").addClass("active")}if(cur_pos<300){$(".nav-menu ul:first li:first, .mobile-menu ul:first li:first").addClass("active")}})});if($(".nav-menu").length){var $mobile_nav=$(".nav-menu").clone().prop({class:"mobile-nav d-lg-none"});$("body").append($mobile_nav);$("body").prepend("<button type=\"button\" class=\"mobile-nav-toggle d-lg-none\"><i class=\"icofont-navigation-menu\"></i></button>");$("body").append("<div class=\"mobile-nav-overly\"></div>");$(document).on("click",".mobile-nav-toggle",function(e){$("body").toggleClass("mobile-nav-active");$(".mobile-nav-toggle i").toggleClass("icofont-navigation-menu icofont-close");$(".mobile-nav-overly").toggle()});$(document).on("click",".mobile-nav .drop-down > a",function(e){e.preventDefault();$(this).next().slideToggle(300);$(this).parent().toggleClass("active")});$(document).click(function(e){var container=$(".mobile-nav, .mobile-nav-toggle");if(!container.is(e.target)&&container.has(e.target).length===0){if($("body").hasClass("mobile-nav-active")){$("body").removeClass("mobile-nav-active");$(".mobile-nav-toggle i").toggleClass("icofont-navigation-menu icofont-close");$(".mobile-nav-overly").fadeOut()}}})}else if($(".mobile-nav, .mobile-nav-toggle").length){$(".mobile-nav, .mobile-nav-toggle").hide()}$(window).scroll(function(){if($(this).scrollTop()>100){$("#header").addClass("header-scrolled")}else{$("#header").removeClass("header-scrolled")}});if($(window).scrollTop()>100){$("#header").addClass("header-scrolled")}$(".portfolio-details-carousel").owlCarousel({autoplay:!0,dots:!0,loop:!0,items:1});$(window).scroll(function(){if($(this).scrollTop()>100){$(".back-to-top").fadeIn("slow")}else{$(".back-to-top").fadeOut("slow")}});$(".back-to-top").click(function(){$("html, body").animate({scrollTop:0},1500,"easeInOutExpo");return !1});$(".clients-carousel").owlCarousel({autoplay:!0,dots:!0,loop:!0,responsive:{0:{items:2},768:{items:4},900:{items:6}}});$("[data-toggle=\"counter-up\"]").counterUp({delay:10,time:1000});$(".testimonials-carousel").owlCarousel({autoplay:!0,dots:!0,loop:!0,responsive:{0:{items:1},768:{items:1},900:{items:2},1400:{items:3}}});$(window).on("load",function(){var portfolioIsotope=$(".portfolio-container").isotope({itemSelector:".portfolio-item",layoutMode:"fitRows"});$("#portfolio-flters li").on("click",function(){$("#portfolio-flters li").removeClass("filter-active");$(this).addClass("filter-active");portfolioIsotope.isotope({filter:$(this).data("filter")});aos_init()});$(document).ready(function(){$(".venobox").venobox()})});function aos_init(){AOS.init({duration:1000,once:!0})}$(window).on("load",function(){aos_init()})})(jQuery)</script>
+
+</body>
+</html>

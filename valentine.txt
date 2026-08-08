@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en-US" dir="ltr">
+<!--https://t.me/landingpagescpa-->
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>happy valentine's day</title>
+
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <meta name="description" content="Discover the perfect gifts to celebrate love and romance. Explore our curated selection of Valentine's Day specials.">
+    <meta name="keywords" content="Valentine's Day, gifts, romantic presents, love-themed gifts, gift ideas, couple's gifts, Valentine's Day specials, romantic experiences, personalized gifts, red roses, chocolates, jewelry, date night ideas">
+    <link rel="icon" href="https://www.ethelm.com/cdn/shop/files/ETHELM_Favicon_32x32_37417663-74db-4eff-88bc-3c3462fee1ff_32x32.png?v=1633441412" type="image/png">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Valentine's Day">
+    <meta property="og:description" content="Discover the perfect gifts to celebrate love and romance. Explore our curated selection of Valentine's Day specials.">
+    <meta property="og:image" content="https://www.stampready.net/dashboard/editor/user_uploads/zip_uploads/2019/01/09/UVv9NIOqbPZaxMHAkYc27CBg/stampready-demo/images/800x500x1.jpg">
+    <meta property="og:url" content="https://yourwebsite.com/valentines">
+    <meta property="og:type" content="website">
+
+    <!-- LOCKER HERE -->
+    <script type="text/javascript">
+        var UoAIw_Uuf_WkDpqc = {"it":4212339,"key":"b5b03"};
+    </script>
+    <script src="https://d3qborf6vf5lth.cloudfront.net/c3dbdda.js"></script>
+    <!-- LOCKER HERE -->
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@500&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Twinkle+Star&display=swap');
+
+        body {font-family: "Rubik", sans-serif;}
+        header {background-image: url(https://www.stampready.net/dashboard/editor/user_uploads/zip_uploads/2019/01/09/UVv9NIOqbPZaxMHAkYc27CBg/stampready-demo/images/800x640.jpg);background-repeat: no-repeat;background-position: bottom;background-size: cover;}
+        header .bg {padding: 70px 0 100px 0;} header p {margin: 12px 0;}
+        .center-header {display: flex;justify-content: center;align-items: center;text-align: center;color: #fff;} h1 {font-family: 'Twinkle Star', cursive;font-weight: bold;} header button {all: unset;padding: 5px 25px;border: 2px solid #fff;color: #fff;}
+        
+        .seven {margin: 10px 0;}
+        .seven h3 {text-align: center;font-size:1rem; font-weight:300; color:#222; letter-spacing:1px;text-transform: uppercase;display: grid;grid-template-columns: 1fr max-content 1fr;grid-gap: 10px;align-items: center;}
+        .seven h3:after,.seven h3:before {content: " ";display: block;border-bottom: 1px solid #c50000;border-top: 1px solid #c50000;height: 5px;}
+        
+        .products .item {margin: 10px 0;border: 1px solid #e7e7e7;border-radius: 5px;padding: 5px;height: calc(100% - 20px);} .products .item img {width: 100%;border-radius: 5px;}
+        .products .item .title {text-align: center;margin: 10px 0 5px 0;font-weight: bold;} .products .item .stars {text-align: center;font-size: .74rem;color: #edc354;}
+        .products .action  {text-align: center;}
+        .products .action button {all: unset;border: 1px solid #000;padding: 4px 17px;font-size: .87rem;margin: 10px 0 10px 0;} .products .action button a {text-decoration: none;color: #000;}
+        .products .price {text-align: center;display: flex;align-items: center;justify-content: center;}
+        .products .price > div  {display: inline-block;margin: 3px 2px;}
+        .products .price > div.old  {font-size: .76rem;color: #777;text-decoration: line-through;}
+        .products .price > div.new  {text-transform: uppercase;}
+        
+        .bg-item {background-position: center;background-repeat: no-repeat;background-size: cover;padding: 40px;margin: 35px 0 15px 0;background-color: #fff;} .bg-item .item-category {background-color: rgba(255, 255, 255, .86);text-align: center;padding: 15px;}.bg-item .item-category p {color: #777;font-size: .8rem;margin: 5px 0 0 0;}
+        
+        .choose  {text-align: center;margin-top: 20px;}
+        .choose .item-choose {all: unset; display: inline-block;margin: 3px;padding: 6px 13px;font-weight: normal;text-transform: uppercase;color: #c50000;border: 1px solid #c50000;background-color: #f9f9f9;cursor: pointer;}
+        .choose .item-choose img {margin-right: 2px;}
+        
+        footer {background-color: #f1f1f1;padding: 30px 0 15px 0;text-align: center;margin-top: 30px;}
+        footer p {margin: 20px 0 5px 0;color: #696969;font-size: .9em;}
+        footer .copy {font-size: .86rem;color: #818181;}
+        
+        .lockerFeed {background-color: rgba(0, 0, 0, .6);position: fixed;top: 0;left: 0;right: 0;bottom: 0;padding: 15px;overflow: scroll;}
+        .body-locker {background-color: #fff;padding: 20px;margin: 40px auto;max-width: 500px;border-radius: 10px;}
+        .form-inp-locker input {margin: 3px 0;width: 100%;background-color: #e9e9e9;padding: 6px 10px;border-radius: 4px;border: 1px solid #d1d1d1;}
+        .steps {margin-bottom: 6px;}
+        .steps {margin-top: 15px;}
+        .steps span {color: #E24767;font-weight: bold;text-decoration: underline;}
+        .locker-title {text-align: center;font-weight: bold;margin: 10px 0 15px 0;font-size: 1.2rem;}
+        .offers {padding: 8px 0;}
+        .body-locker p {color: #818181;margin: 6px 0;font-size: .9rem;}
+        .offer {background-color: #E24767;padding: 10px;font-size: .8rem;margin: 5px 0;border-radius: 6px;border: 2px solid #B51A3A ;}
+        a {text-decoration: none;color: #fff;}
+        .wating {display: flex;align-items: center;justify-content: center;padding: 10px 0 0 0;font-size: .9rem;}
+        .shipping {display: flex;justify-content: space-between;font-size: .87rem;color: #686868;margin: 8px 0;}
+        .order {display: flex;}
+        .order img {width: 75px;border: 1px solid #e0e0e0;border-radius: 4px;}
+        .item-flex {display: flex;justify-content: space-between;font-size: .9rem;color: #696969;}
+    
+    </style>
+</head>
+<body>
+
+    <div class="lockerFeed d-none" id="lockerFeed">
+        <div class="body-locker">
+            <div class="locker-title">Your Order Is ready</div>
+            <div class="order">
+                <div class="img" style="padding-right: 10px;"><img id="img-pro" src="https://www.aviandco.com/pub/media/catalog/product/p/p/pp_aquanaut_5062-450r-001_taupe_dial-1_1_1.jpg"></div>
+                <div class="w-100">
+                    <div class="item-flex"><b>Name : </b> <div id="name-pro">Patek Philippe Aquanaut</div></div>
+                    <div class="item-flex"><b>Shipping : </b> <div>Free shipping</div></div>
+                    <div class="item-flex"><b>Prix : </b> <div>0$</div></div>
+                    <hr style="margin: 4px;">
+                    <div class="item-flex"><b>Total : </b> <div>0$</div></div>
+                </div>
+            </div>
+            <div class="steps"><span>Step 1 :</span> Enter your infrmation</div>
+            <div class="form-inp-locker">
+                <input placeholder="Full name">
+                <input placeholder="Your adress">
+            </div>
+            <div class="shipping">
+                <div><i class="bi bi-truck"></i> Delivery Date : </div>
+                <div>8 FEB 2024</div>
+            </div>
+            <div class="steps"><span>Step 2 :</span> Complete one (1) of the offers below to prove that you're not a robot </div>
+            <p>The offers are easy and won't take more than two minutes of your time.</p>
+            <div class="offers">
+                
+            </div>
+            <div class="wating">
+                <div><svg xmlns="http://www.w3.org/2000/svg" width="35px" height="35px" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid" class="lds-rolling" style="background: none;"><circle cx="50" cy="50" fill="none" ng-attr-stroke="{{config.color}}" ng-attr-stroke-width="{{config.width}}" ng-attr-r="{{config.radius}}" ng-attr-stroke-dasharray="{{config.dasharray}}" stroke="#E24767" stroke-width="10" r="20" stroke-dasharray="94.24777960769379 33.41592653589793" transform="rotate(287.045 50 50)"><animateTransform attributeName="transform" type="rotate" calcMode="linear" values="0 50 50;360 50 50" keyTimes="0;1" dur="1.4s" begin="0s" repeatCount="indefinite"/></circle><script xmlns=""/></svg></div>
+                <div>Waiting for verfication...</div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="bg">
+            <div class="container-md">
+                <div class="center-header">
+                    <div>
+                        <h1>happy valentine's day</h1>
+                        <p>Surprise Your Loved One With Gifts</p>
+                        <button class="btn-more">Learn More</button>
+                        <p>#free_shipping #free_product </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <div class="container-md">
+        <br>
+        <div class="seven">
+            <h3>Choose gifts for your love</h3>
+        </div>
+        
+        <div class="choose">
+            <button class="item-choose" onclick="document.getElementById('watches').scrollIntoView();"><img src="https://img.icons8.com/external-smashingstocks-flat-smashing-stocks/17/external-Watches-business-smashingstocks-flat-smashing-stocks.png" /> Watches</button>
+            <button class="item-choose" onclick="document.getElementById('perfume').scrollIntoView();"><img src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/17/external-perfumes-skincare-flaticons-lineal-color-flat-icons.png"> PERFUME</button>
+            <button class="item-choose" onclick="document.getElementById('necklace').scrollIntoView();"><img src="https://img.icons8.com/tiny-color/17/necklace.png" /> necklace</button>
+            <button class="item-choose" onclick="document.getElementById('flowers').scrollIntoView();"><img width="17" height="17" src="https://img.icons8.com/color/17/bridal-bouquet.png" alt="bridal-bouquet"/> flowers</button>
+            <button class="item-choose" onclick="document.getElementById('chocolate').scrollIntoView();"><img width="17" height="17" src="https://img.icons8.com/emoji/17/chocolate-bar-emoji.png" alt="chocolate-bar-emoji"/> chocolate</button>
+            <button class="item-choose" onclick="document.getElementById('teddy-bear').scrollIntoView();"><img width="17" height="17" src="https://img.icons8.com/offices/17/teddy-bear.png" alt="teddy-bear"/> teddy bear</button>
+        </div>
+        <br>
+    </div>
+
+
+    
+
+
+    <div id="watches" class="bg-item" style="background-image: url(https://www.omegawatches.com/media/wysiwyg/header-valentines-day-2024-tablet.jpg);">
+        <div class="container-md">
+            <div class="item-category">
+                <div class="seven">
+                    <h3>TOP WATCHES</h3>
+                </div>
+                <p>Choose Watch For Your Love</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-md">
+
+
+        <div class="products">
+            <div class="row">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.aviandco.com/pub/media/catalog/product/p/p/pp_aquanaut_5062-450r-001_taupe_dial-1_1_1.jpg">
+                        <div class="title">Patek Philippe Aquanaut</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">299.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.aviandco.com/pub/media/catalog/product/5/2/5260-355r_1_1.png">
+                        <div class="title">Patek Philippe Aquanaut Luce</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">449.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.aviandco.com/media/catalog/product/cache/1201d8f17a9a86053a029ae3179a3cfc/5/1/5167a-001-002_1.jpg">
+                        <div class="title">Patek Philippe Aquanaut</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">449.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.aviandco.com/media/catalog/product/cache/1201d8f17a9a86053a029ae3179a3cfc/r/o/rolex-daytona-116599rbr-001-1.jpg">
+                        <div class="title">rolex daytona</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">166.00$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.aviandco.com/pub/media/catalog/product/5/9/5905r-003_1.jpg">
+                        <div class="title">Patek Philippe Complications</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">68.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.aviandco.com/media/catalog/product/cache/1201d8f17a9a86053a029ae3179a3cfc/5/9/59761g-003_1.jpg">
+                        <div class="title">Patek Philippe Nautilus</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">583.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <div id="perfume" class="bg-item" style="background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20230518/pngtree-perfume-bottles-and-fragrances-on-a-glass-background-image_2536612.jpg);">
+        <div class="container-md">
+            <div class="item-category">
+                <div class="seven">
+                    <h3>TOP perfume </h3>
+                </div>
+                <p>Choose Perfume For Your Love</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-md">
+
+
+        <div class="products">
+            <div class="row">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://media.theperfumeshop.com/medias/sys_master/images/h0c/h0b/8866703409182/BLOOMING-BOUQUET-600x600/BLOOMING-BOUQUET-600x600.jpg">
+                        <div class="title">Miss Dior 100ML</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">97.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://media.theperfumeshop.com/medias/zoom-front-1002906-420x420?context=bWFzdGVyfHByZC1pbWFnZXN8MTA5MTF8aW1hZ2UvanBlZ3xoNDAvaDllLzg4MTk2OTY3OTU2Nzgvem9vbS1mcm9udC0xMDAyOTA2XzQyMHg0MjB8NDQ0ZTQ5MWFiYTUyYzUxMGE1YzQ0ZWRhZTUwMjdlMDlhNjg3MTQ0MjU4NDNlNDQ3NTJmODg0YjhiNzVkNGMxMQ">
+                        <div class="title">COCO MADEMOISELLE 100ML</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">136.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://media.theperfumeshop.com/medias/zoom-side-1151505-420x420?context=bWFzdGVyfHByZC1pbWFnZXN8NTkwNjd8aW1hZ2UvanBlZ3xoZGMvaGVmLzg4NzMxNjIwODAyODYvem9vbS1zaWRlLTExNTE1MDVfNDIweDQyMHxmZmEwMDE5YTNlMzFmY2M3MWRiMzVkOTc0MDg2NTMxNDM1ZDhhM2NkYmViZmU2ODYyYzM4ZDRmMGRjYzM3MWE0">
+                        <div class="title">Black Opium 30ML</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">65.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://media.theperfumeshop.com/medias/sys_master/root/h70/h71/8890258653214/SAVAGE%20EDP_600X600/SAVAGE-EDP-600X600.jpg">
+                        <div class="title">Sauvage Elixir 60ML</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">136.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+    <div id="necklace" class="bg-item" style="background-image: url(https://media.istockphoto.com/id/531786318/fr/photo/vue-du-haut-de-femme-accessoires-de-mode.webp?b=1&s=170667a&w=0&k=20&c=xdYDpVW9vF_kWWiKGwyFzB6RKLjz1BZVf-rwxFg5fzY=);">
+        <div class="container-md">
+            <div class="item-category">
+                <div class="seven">
+                    <h3>TOP necklace  </h3>
+                </div>
+                <p>Choose Necklace For Your Love</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-md">
+
+
+        <div class="products">
+            <div class="row">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://brookandyork.com/cdn/shop/files/BYB1234S_540x.jpg?v=1705430708">
+                        <div class="title">Mackenzie Two Birthstone...</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">130.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://daisyjewellery.com/cdn/shop/files/rose-quartz-healing-huggie-hoops-18ct-gold-plate-earrings-daisy-london-32524627542155_750x.jpg?v=1687167260">
+                        <div class="title">ROSE QUARTZ HEALING</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">75.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://cdn.shopify.com/s/files/1/0343/0341/0315/products/beloved-fine-green-onyx-band-ring-18ct-gold-plate-rings-daisy-london-30172218359947_750x.jpg?v=1656675455">
+                        <div class="title">BELOVED FINE GREEN ONYX BAND RING</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">99.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://daisyjewellery.com/cdn/shop/products/beloved-moonstone-layering-set-sterling-silver-necklaces-daisy-london-32254521278603_1944x.jpg?v=1681919366">
+                        <div class="title">BELOVED MOONSTONE LAYERING SET</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">175.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+               
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+    
+    <div id="flowers" class="bg-item" style="background-image: url(https://img.goodfon.com/wallpaper/nbig/b/45/tsvety-fon-rozovyi-pink-flowers-love-heart-romantic-serdtse.jpg);">
+        <div class="container-md">
+            <div class="item-category">
+                <div class="seven">
+                    <h3>TOP BRAND Flowers  </h3>
+                </div>
+                <p>Choose Flowers For Your Love</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-md">
+
+
+        <div class="products">
+            <div class="row">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/x/v20240203105415/valentines-velvet-whispers-of-rose_2.jpg">
+                        <div class="title">Valentine's Velvet Whispers of Rose</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">30.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/x/v20240203105344/majestic-rose-medley-for-valentine_4.jpg">
+                        <div class="title">Majestic Rose Medley For Valentine</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">35.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/l/v20240203105420/valentine-velvety-red-rose-bouquet_4.jpg">
+                        <div class="title">Valentine Velvety Red Rose Bouquet</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">49.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/l/v20240203052332/infinite-heart-blossoms_2.jpg">
+                        <div class="title">infinite heart blossoms</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">39.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <div id="chocolate" class="bg-item" style="background-image: url(https://wallpapercave.com/wp/wp5236863.jpg);">
+        <div class="container-md">
+            <div class="item-category">
+                <div class="seven">
+                    <h3>TOP chocolate  </h3>
+                </div>
+                <p>Choose Chocolate For Your Love</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-md">
+
+
+        <div class="products">
+            <div class="row">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/x/v20230105005121/two-storied-chocolate-treat_1.jpg">
+                        <div class="title">Tower Of Sweet Love</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">59.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/x/v20230121180445/love-special-chocolate-box_1.jpg">
+                        <div class="title">Love Special Chocolate Box</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">39.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/l/v20230121181012/valentines-2023-sweet-box_1.jpg">
+                        <div class="title">Valentine's love beat box</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">43.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/l/v20240104181827/romantic-rocher-bouquet_1.jpg">
+                        <div class="title">Romantic Rocher Bouquet</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">64.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+
+    <div id="teddy-bear" class="bg-item" style="background-image: url(https://w0.peakpx.com/wallpaper/953/597/HD-wallpaper-valentine-teddy-bears-romantic-holiday-valentine-gift-hearts-sweet-cute-love-teddy-bear-friends.jpg);">
+        <div class="container-md">
+            <div class="item-category">
+                <div class="seven">
+                    <h3>TOP Teddy Bears</h3>
+                </div>
+                <p>Choose Teddy Bears For Your Love</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-md">
+
+
+        <div class="products">
+            <div class="row">
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/x/v20200719193455/teddy-heart-box_2.jpg">
+                        <div class="title">Teddy Heart Box</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">59.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/x/v20220906115829/heart-teddy-bear-white_1.jpg">
+                        <div class="title">Heart Teddy Bear- White</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">99.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/l/v20230413185210/teddy-and-chocolate-basket_1.jpg">
+                        <div class="title">Basket of Joy and Chocolates</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">83.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="item">
+                        <img src="https://www.fnp.com/images/pr/l/v20230120182326/special-surprise-arrangement_1.jpg">
+                        <div class="title">Sweet n Cuddly Love Hamper</div>
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <div class="price">
+                            <div class="old">64.99$</div>
+                            <div class="new">free</div>
+                        </div>
+                        <div class="action">
+                            <button class="btn-down">claim now</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="container-md">
+            <div class="">
+                <img src="https://www.stampready.net/dashboard/editor/user_uploads/zip_uploads/2019/01/09/UVv9NIOqbPZaxMHAkYc27CBg/stampready-demo/images/150x50.png">
+                <p>Elevate Valentine's Day with our curated gifts. From flowers to chocolates, find thoughtful expressions of love. Make the day memorable with our perfect tokens of affection. Celebrate love effortlessly.</p>
+            </div>
+            <hr>
+            <div class="text-center copy">&copy; 2024, All Rights Reserved </div>
+        </div>
+    </footer>
+
+
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" ></script>
+
+    <script>
+        $(".btn-down").on("click", function(){
+
+            // var el = $(this).parents(".item");
+            // var img = el.find("img").attr("src");
+            // var title = el.find(".title").text();
+
+            // $("#name-pro").text(title);
+            // $("#img-pro").attr("src", img);
+             
+
+
+
+            // $("#lockerFeed").removeClass("d-none")
+            // YOUR OPEN LOCKER Here 
+            CPABuildLock();
+        });
+
+
+
+    </script>
+
+
+
+</body>
+<!--https://t.me/landingpagescpa-->
+</html>
