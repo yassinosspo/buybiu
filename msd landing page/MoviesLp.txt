@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Anime Template">
+    <meta name="keywords" content="Anime, unica, creative, html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title></title>
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;500;600;700;800;900&display=swap"rel="stylesheet">
+
+    <!-- Css Styles -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" type="text/css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" type="text/css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/elegant-icons@0.0.1/style.min.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/slicknav.min.css" type="text/css">
+    
+    <!-- DIR LOCKER HNA -->
+    
+
+    
+    <!-- DIR LOCKER HNA -->
+    
+    <style type="text/css">
+	    html,body {height: 100%;font-family: "Mulish", sans-serif;-webkit-font-smoothing: antialiased;
+	    background: #0b0c2a;
+	    }
+	    
+	    h1,h2,h3,h4,h5,h6{margin:0;color:#111;font-weight:400;font-family:Mulish,sans-serif}h1{font-size:70px}h2{font-size:36px}h3{font-size:30px}h4{font-size:24px}h5{font-size:18px}h6{font-size:16px}p{font-size:15px;font-family:Mulish,sans-serif;color:#3d3d3d;font-weight:400;line-height:25px;margin:0 0 15px}img{max-width:100%}input:focus,select:focus,button:focus,textarea:focus{outline:0}a:hover,a:focus{text-decoration:none;outline:0;color:#fff}ul,ol{padding:0;margin:0}
+	    
+	    .section-title{margin-bottom:30px}.section-title h4,.section-title h5{color:#fff;font-weight:600;line-height:21px;text-transform:uppercase;padding-left:20px;position:relative;font-family:Oswald,sans-serif}.section-title h4:after,.section-title h5:after{position:absolute;left:0;top:-6px;height:32px;width:4px;background:#e53637;content:""}.set-bg{background-repeat:no-repeat;background-size:cover;background-position:center center;width:100%}.spad{padding-top:100px;padding-bottom:100px}.text-white h1,.text-white h2,.text-white h3,.text-white h4,.text-white h5,.text-white h6,.text-white p,.text-white span,.text-white li,.text-white a{color:#fff}.primary-btn{display:inline-block;font-size:13px;font-weight:700;text-transform:uppercase;color:#fff;letter-spacing:2px}.primary-btn span{font-size:18px;margin-left:5px;position:relative;top:3px}.site-btn{font-size:13px;color:#fff;background:#e53637;font-weight:700;border:0;border-radius:2px;letter-spacing:2px;text-transform:uppercase;display:inline-block;padding:12px 30px}
+	    
+	    #preloder{position:fixed;width:100%;height:100%;top:0;left:0;z-index:999999;background:#000}.loader{width:40px;height:40px;position:absolute;top:50%;left:50%;margin-top:-13px;margin-left:-13px;border-radius:60px;animation:loader .8s linear infinite;-webkit-animation:loader .8s linear infinite}@keyframes loader{0%{-webkit-transform:rotate(0deg);transform:rotate(0deg);border:4px solid #f44336;border-left-color:transparent}50%{-webkit-transform:rotate(180deg);transform:rotate(180deg);border:4px solid #673ab7;border-left-color:transparent}100%{-webkit-transform:rotate(360deg);transform:rotate(360deg);border:4px solid #f44336;border-left-color:transparent}}@-webkit-keyframes loader{0%{-webkit-transform:rotate(0deg);border:4px solid #f44336;border-left-color:transparent}50%{-webkit-transform:rotate(180deg);border:4px solid #673ab7;border-left-color:transparent}100%{-webkit-transform:rotate(360deg);border:4px solid #f44336;border-left-color:transparent}}
+	    .spacial-controls{position:fixed;width:111px;height:91px;top:0;right:0;z-index:999}.spacial-controls .search-switch{display:block;height:100%;padding-top:30px;background:#323232;text-align:center;cursor:pointer}
+	    
+	    .search-model{display:none;position:fixed;width:100%;height:100%;left:0;top:0;background:#000;z-index:99999}.search-model-form{padding:0 15px}.search-model-form input{width:500px;font-size:40px;border:0;border-bottom:2px solid #333;background:0 0;color:#999}.search-close-switch{position:absolute;width:50px;height:50px;background:#333;color:#fff;text-align:center;border-radius:50%;font-size:28px;line-height:28px;top:30px;cursor:pointer;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}
+	    
+	    .header{background:#070720}.header__logo{padding:20px 0 17px}.header__logo a{display:inline-block;font-size:20px;color:white;font-weight:900}.header__menu{text-align:center}.header__menu ul li{list-style:none;display:inline-block;position:relative;margin-right:16px}.header__menu ul li.active a{background:#e53637;color:#fff}.header__menu ul li:hover a{color:#fff}.header__menu ul li:hover .dropdown{top:62px;opacity:1;visibility:visible}.header__menu ul li:hover .dropdown li a{background:0}.header__menu ul li:last-child{margin-right:0}.header__menu ul li .dropdown{position:absolute;left:0;top:82px;width:150px;background:#fff;text-align:left;padding:5px 0;z-index:9;opacity:0;visibility:hidden;-webkit-transition:all,.3s;-o-transition:all,.3s;transition:all,.3s}.header__menu ul li .dropdown li{display:block;margin-right:0}.header__menu ul li .dropdown li a{font-size:14px;color:#111;font-weight:500;padding:5px 20px}.header__menu ul li a{font-size:15px;color:#b7b7b7;display:block;font-weight:700;-webkit-transition:all,.5s;-o-transition:all,.5s;transition:all,.5s;padding:20px}.header__menu ul li a span{position:relative;font-size:17px;top:2px}.header__right{text-align:right;padding:20px 0 15px}.header__right a{display:inline-block;font-size:18px;color:#fff;margin-right:30px}.header__right a:last-child{margin-right:0}.slicknav_menu{display:none}
+	    
+	    .product__sidebar__view__item{height:190px;position:relative;border-radius:5px;margin-bottom:20px}.product__sidebar__view__item .ep{font-size:13px;color:#fff;background:#e53637;display:inline-block;padding:2px 12px;border-radius:4px;position:absolute;left:10px;top:10px}.product__sidebar__view__item .view{font-size:13px;color:#fff;background:#3d3d3d;display:inline-block;padding:2px 10px;border-radius:4px;position:absolute;right:10px;top:10px}.product__sidebar__view__item h5{position:absolute;left:0;bottom:25px;width:100%;padding:0 30px 0 20px}.product__sidebar__view__item h5 a{color:#fff;font-weight:700;line-height:26px}
+	    
+	    .anime-details{padding-top:60px}.anime__details__content{margin-bottom:65px}.anime__details__text{position:relative}.anime__details__text p{color:#b7b7b7;font-size:18px;line-height:30px}.anime__details__pic{height:440px;border-radius:5px;position:relative}.anime__details__pic .comment{font-size:13px;color:#fff;background:#3d3d3d;display:inline-block;padding:2px 10px;border-radius:4px;position:absolute;left:10px;bottom:25px}.anime__details__pic .view{font-size:13px;color:#fff;background:#3d3d3d;display:inline-block;padding:2px 10px;border-radius:4px;position:absolute;right:10px;bottom:25px}
+	    .anime__details__title{margin-bottom:20px}.anime__details__title h3{color:#fff;font-weight:700;margin-bottom:13px}.anime__details__title span{font-size:15px;color:#b7b7b7;display:block}.anime__details__rating{text-align:center;position:absolute;right:0;top:0}.anime__details__rating .rating i{font-size:24px;color:#e89f12;display:inline-block}.anime__details__rating span{display:block;font-size:18px;color:#b7b7b7}.anime__details__widget{margin-bottom:15px}.anime__details__widget ul{margin-bottom:20px}.anime__details__widget ul li{list-style:none;font-size:15px;color:#fff;line-height:30px;position:relative;padding-left:18px}.anime__details__widget ul li:before{position:absolute;left:0;top:12px;height:6px;width:6px;background:#b7b7b7;content:""}.anime__details__widget ul li span{color:#b7b7b7;width:115px;display:inline-block}.anime__details__btn .follow-btn{font-size:13px;color:#fff;background:#e53637;display:inline-block;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 20px;border-radius:4px;margin-right:11px}.anime__details__btn button{background:0;border:0;outline:0}.anime__details__btn .watch-btn span{font-size:13px;color:#fff;background:#e53637;display:inline-block;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 20px;border-radius:4px 0 0 4px;margin-right:1px}.anime__details__btn .watch-btn i{font-size:20px;display:inline-block;background:#e53637;padding:11px 5px 16px 8px;color:#fff;border-radius:0 4px 4px 0}
+	    .anime__details__review{margin-bottom:55px}.anime__review__item{overflow:hidden;margin-bottom:15px}.anime__review__item__pic{float:left;margin-right:20px;position:relative}.anime__review__item__pic:before{position:absolute;right:-30px;top:15px;border-top:15px solid transparent;border-left:15px solid #1d1e39;content:"";-webkit-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg)}.anime__review__item__pic img{height:50px;width:50px;border-radius:50%}.anime__review__item__text{overflow:hidden;background:#1d1e39;padding:18px 30px 16px 20px;border-radius:10px}.anime__review__item__text h6{color:#fff;font-weight:700;margin-bottom:10px}.anime__review__item__text h6 span{color:#b7b7b7;font-weight:400}.anime__review__item__text p{color:#b7b7b7;line-height:23px;margin-bottom:0}.anime__details__form form textarea{width:100%;font-size:15px;color:#b7b7b7;padding-left:20px;padding-top:12px;height:110px;border:0;border-radius:5px;resize:none;margin-bottom:24px}.anime__details__form form button{font-size:11px;color:#fff;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:#e53637;border:0;padding:10px 15px;border-radius:2px}
+	    
+	    .breadcrumb-option{padding-top:35px}.breadcrumb__links a{font-size:15px;color:#fff;margin-right:18px;display:inline-block;position:relative}.breadcrumb__links a i{margin-right:5px;color:#e53637}.breadcrumb__links a:after{position:absolute;right:-14px;top:0;content:"";font-family:FontAwesome}.breadcrumb__links span{font-size:15px;color:#b7b7b7;display:inline-block}
+	    .normal-breadcrumb{height:300px;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}.normal__breadcrumb__text h2{color:#fff;font-size:48px;font-family:Oswald,sans-serif;font-weight:700;margin-bottom:22px}.normal__breadcrumb__text p{color:#fff;font-size:24px;margin-bottom:0}
+	    
+	    .footer{background:#070720;padding-top:60px;padding-bottom:40px;position:relative}.page-up{position:absolute;left:50%;top:-25px;margin-left:-25px}.page-up a{display:inline-block;font-size:36px;color:#fff;height:50px;width:50px;background:#e53637;line-height:50px;text-align:center;border-radius:50%}.page-up a span{position:relative;top:2px;left:-1px}.footer__nav{text-align:center}.footer__nav ul li{list-style:none;display:inline-block;position:relative;margin-right:40px}.footer__nav ul li:last-child{margin-right:0}.footer__nav ul li a{font-size:15px;color:#b7b7b7;display:block;font-weight:700}.footer__logo a{display:inline-block;font-size:20px;color:white;font-weight:900}.footer__copyright__text{color:#b7b7b7;margin-bottom:0;text-align:right}.footer__copyright__text a{color:#e53637}.footer p{text-align:center;color:#777777;}
+	    
+	    @media only screen and (min-width:1200px){.container{max-width:1170px}}
+	    @media only screen and (min-width:768px) and (max-width:991px){.header{position:relative}.header .container{position:relative}.header__right{position:absolute;right:120px;top:-42px;padding:0}.header__menu{display:none}.slicknav_menu{background:0;padding:0;display:block}.slicknav_nav{position:absolute;left:0;top:60px;width:100%;background:#fff;padding:15px 30px;z-index:9}.slicknav_nav ul{margin:0}.slicknav_nav .slicknav_row,.slicknav_nav a{padding:7px 0;margin:0;color:#111;font-weight:600}.slicknav_btn{border-radius:0;background-color:#222;position:absolute;right:0;top:9px}.slicknav_nav .slicknav_arrow{color:#111}.slicknav_nav .slicknav_row:hover{border-radius:0;background:0;color:#111}.slicknav_nav a:hover{border-radius:0;background:0;color:#111}.product__sidebar{padding-top:50px}.footer__logo{text-align:center;margin-bottom:20px}.footer__nav{margin-bottom:15px}.footer__copyright__text{text-align:center}.anime__details__widget ul li span{width:90px}.anime__details__pic{margin-bottom:40px}.anime__details__sidebar{padding-top:50px}}
+	    @media only screen and (max-width:767px){.header{position:relative}.header .container{position:relative}.header__right{position:absolute;right:120px;top:-42px;padding:0}.header__menu{display:none}.slicknav_menu{background:0;padding:0;display:block}.slicknav_nav{position:absolute;left:0;top:60px;width:100%;background:#fff;padding:15px 30px;z-index:9}.slicknav_nav ul{margin:0}.slicknav_nav .slicknav_row,.slicknav_nav a{padding:7px 0;margin:0;color:#111;font-weight:600}.slicknav_btn{border-radius:0;background-color:#222;position:absolute;right:0;top:9px}.slicknav_nav .slicknav_arrow{color:#111}.slicknav_nav .slicknav_row:hover{border-radius:0;background:0;color:#111}.slicknav_nav a:hover{border-radius:0;background:0;color:#111}.product__sidebar{padding-top:50px}.footer__logo{text-align:center;margin-bottom:20px}.footer__nav{margin-bottom:15px}.footer__copyright__text{text-align:center}.blog__details__title h2{font-size:34px;line-height:normal}.anime__details__pic{margin-bottom:40px}.anime__details__sidebar{padding-top:50px}.btn__all{text-align:left}.product__page__title .section-title{margin-bottom:30px}.product__page__title .product__page__filter{text-align:left}.anime__details__rating{text-align:left;position:relative;margin-bottom:20px}.search-model-form input{width:100%}}
+	    @media only screen and (max-width:479px){.footer__nav ul li{margin-right:10px}.anime__details__btn .follow-btn{padding:14px 26px;margin-right:11px;margin-bottom:25px}.anime__details__widget ul li span{width:85px}.header__right a{margin-right:10px}.anime__review__item__text h6 span{font-size:12px}.anime__review__item__text{padding:18px 20px 20px}}
+    </style>
+    
+</head>
+
+<body>
+
+	<!-- Page Preloder -->
+	<div id="preloder">
+	    <div class="loader"></div>
+	</div>
+	
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-2">
+                    <div class="header__logo">
+                    
+                        <a href="#">MyCima</a>
+                        
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="header__nav">
+                        <nav class="header__menu mobile-menu">
+                            <ul>
+                                <li class="active"><a href="#">Homepage</a></li>
+                                <li><a href="#">Categories <span class="arrow_carrot-down"></span></a>
+                                    <ul class="dropdown">
+                                        <li><a>Categories</a></li>
+                                        <li><a>Anime Details</a></li>
+                                        <li><a>Anime Watching</a></li>
+                                        <li><a>Blog Details</a></li>
+                                        <li><a>Sign Up</a></li>
+                                        <li><a>Login</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="#">Our Blog</a></li>
+                                <li><a href="#">Contacts</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="header__right">
+                        <a class="search-switch"><span class="icon_search"></span></a>
+                        <a><span class="icon_profile"></span></a>
+                    </div>
+                </div>
+            </div>
+            <div id="mobile-menu-wrap"></div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Breadcrumb Begin -->
+    <div class="breadcrumb-option">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="breadcrumb__links">
+                        <a href="#"><i class="fa fa-home"></i> Home</a>
+                        <a href="#">Categories</a>
+                        <span>Historical Drama</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Breadcrumb End -->
+
+    <!-- Anime Section Begin -->
+    <section class="anime-details spad">
+        <div class="container">
+            <div class="anime__details__content">
+                <div class="row">
+                    <div class="col-lg-3">
+                    
+                    			<!-- Tswira Dyal Movie ( Main Image ) -->
+                        <div class="anime__details__pic set-bg" data-setbg="https://m.media-amazon.com/images/M/MV5BMDBmYTZjNjUtN2M1MS00MTQ2LTk2ODgtNzc2M2QyZGE5NTVjXkEyXkFqcGdeQXVyNzAwMjU2MTY@._V1_.jpg">
+                            
+                            
+                            <div class="comment"><i class="fa fa-comments"></i> 31k</div>
+                            <div class="view"><i class="fa fa-eye"></i> 131,541</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9">
+                        <div class="anime__details__text">
+                            <div class="anime__details__title">
+                                <h3>Oppenheimer</h3>
+                                <span>Drama/Thriller</span>
+                            </div>
+                            <div class="anime__details__rating">
+                                <div class="rating">
+                                    <a href="#"><i class="fa fa-star"></i></a>
+                                    <a href="#"><i class="fa fa-star"></i></a>
+                                    <a href="#"><i class="fa fa-star"></i></a>
+                                    <a href="#"><i class="fa fa-star"></i></a>
+                                    <a href="#"><i class="fa fa-star-half-o"></i></a>
+                                </div>
+                                <span>112.646 Votes</span>
+                            </div>
+                            
+                            <!-- Movie Description -->
+                            <p>During World War II, Lt. Gen. Leslie Groves Jr. appoints physicist J. Robert Oppenheimer to work on the top-secret Manhattan Project. Oppenheimer and a team of scientists spend years developing and designing the atomic bomb. Their work comes to fruition on July 16, 1945, as they witness the world's first nuclear explosion, forever changing the course of history.</p>
+                            
+                            
+                            <div class="anime__details__widget">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6">
+                                        <ul>
+                                            <li><span>Type:</span> Historical Drama</li>
+                                            <li><span>Studios:</span> Paramount Pictures</li>
+                                            <li><span>Date aired:</span> October 20, 1989</li>
+                                            <li><span>Status:</span> Released</li>
+                                            <li><span>Genre:</span> Drama, Historical</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6">
+                                        <ul>
+                                            <li><span>Rating:</span> 8.6 / 10</li>
+                                            <li><span>Duration:</span> 2h 7min</li>
+                                            <li><span>Quality:</span> HD</li>
+                                            <li><span>Views:</span> 131,541</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="anime__details__btn">
+                            
+                            
+                            
+                            		<!-- CPA   Bdl Onclick B Dyalk -->
+                                <button onclick="MS()" ><a class="follow-btn"><i class="fa fa-heart-o"></i> Follow</a></button>
+                                <button onclick="MS()" ><a class="watch-btn"><span>Watch Now</span> <i class="fa fa-angle-right"></i></a></button>
+                            
+                            
+                            
+                            
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 col-md-8">
+                        <div class="anime__details__review">
+                            <div class="section-title">
+                                <h5>Reviews</h5>
+                            </div>
+                            <div class="anime__review__item">
+                                <div class="anime__review__item__pic">
+                                    <img src="https://a.ltrbxd.com/resized/avatar/twitter/1/7/9/8/9/9/shard/http___pbs.twimg.com_profile_images_1445429139297689605_fR3zh6m4-0-48-0-48-crop.jpg?v=5768b462d6" alt="">
+                                </div>
+                                <div class="anime__review__item__text">
+                                    <h6>Chris Curry - <span> 22 Jul 2023</span></h6>
+                                    <p>truly incredible filmmaking and also the best movie ever for people who like to point out random actors that they recognise from something else</p>
+                                </div>
+                            </div>
+                            <div class="anime__review__item">
+                                <div class="anime__review__item__pic">
+                                    <img src="https://a.ltrbxd.com/resized/avatar/upload/3/7/2/4/4/3/1/shard/avtr-0-80-0-80-crop.jpg?v=a3fd8b58c3" alt="">
+                                </div>
+                                <div class="anime__review__item__text">
+                                    <h6>Lewis Mann - <span> 21 Jul 2023</span></h6>
+                                    <p>can’t wait to rewatch this with subtitles</p>
+                                </div>
+                            </div>
+                            <div class="anime__review__item">
+                                <div class="anime__review__item__pic">
+                                    <img src="https://a.ltrbxd.com/resized/avatar/upload/7/1/5/4/7/1/5/shard/avtr-0-48-0-48-crop.jpg?v=f289037874" alt="">
+                                </div>
+                                <div class="anime__review__item__text">
+                                    <h6>Louis Tyler - <span> 21 Jul 2023</span></h6>
+                                    <p>It was really really really good. i guess U could also say that.</p>
+                                </div>
+                            </div>
+                            <div class="anime__review__item">
+                                <div class="anime__review__item__pic">
+                                    <img src="https://a.ltrbxd.com/resized/avatar/upload/3/3/8/4/0/1/9/shard/avtr-0-48-0-48-crop.jpg?v=a82e8199a4" alt="">
+                                </div>
+                                <div class="anime__review__item__text">
+                                    <h6>Chris Curry - <span> 20 Jul 2023</span></h6>
+                                    <p>terrifying stuff. did people really use to wear hats like that</p>
+                                </div>
+                            </div>
+                            <div class="anime__review__item">
+                                <div class="anime__review__item__pic">
+                                    <img src="https://a.ltrbxd.com/resized/avatar/upload/8/6/1/4/0/0/2/shard/avtr-0-48-0-48-crop.jpg?v=8479df969e" alt="">
+                                </div>
+                                <div class="anime__review__item__text">
+                                    <h6>Lewis Mann - <span> 18 Jul 2023</span></h6>
+                                    <p>This movie fucked even harder on 2nd watch.</p>
+                                </div>
+                            </div>
+                            <div class="anime__review__item">
+                                <div class="anime__review__item__pic">
+                                    <img src="https://a.ltrbxd.com/resized/avatar/upload/4/4/0/1/8/2/2/shard/avtr-0-48-0-48-crop.jpg?v=178d8061b2" alt="">
+                                </div>
+                                <div class="anime__review__item__text">
+                                    <h6>Louis Tyler - <span> 18 Jul 2023</span></h6>
+                                    <p>Someone finally fixed his audio!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="anime__details__form">
+                            <div class="section-title">
+                                <h5>Your Comment</h5>
+                            </div>
+                            <form action="#">
+                                <textarea placeholder="Your Comment"></textarea>
+                                <button type="submit"><i class="fa fa-location-arrow"></i> Review</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4">
+                        <div class="anime__details__sidebar">
+                            <div class="section-title">
+                                <h5>you might like...</h5>
+                            </div>
+                            <div class="product__sidebar__view__item set-bg" data-setbg="https://occ-0-987-2433.1.nflxso.net/dnm/api/v6/6gmvu2hxdfnQ55LZZjyzYR4kzGk/AAAABcWzBOWXFMhnbCu1y1k--N2HnY32X4XQVKAJIu4W7HRnEeh7FGCN_WmkMq2g39yzwNqSnaz0elw5CBDvoRKwUSdJnWd4Pw3ucNj0fVrpNgwEF-cG0HpAPVTOPvnWunZzMxiR.jpg?r=a98">
+                                <div class="ep">8.5 / 10</div>
+                                <div class="view"><i class="fa fa-eye"></i> 46.191</div>
+                                <h5><a href="#">Extraction 2</a></h5>
+                            </div>
+                            <div class="product__sidebar__view__item set-bg" data-setbg="https://occ-0-987-2433.1.nflxso.net/dnm/api/v6/6gmvu2hxdfnQ55LZZjyzYR4kzGk/AAAABat3_i7Vx4ocen3z2vpcuJIRW1v4nZvjq7WbI1lynv87Ewl32vxiXurPCvSFmQ30giQ3I9SZUeWi9GN8VadZguGSSO1N58BpJnnKRlm1JV935vZm5dDFpicx9HXW60eg9g9q.jpg?r=dfa">
+                                <div class="ep">7.5 / 10</div>
+                                <div class="view"><i class="fa fa-eye"></i> 31.297</div>
+                                <h5><a href="#">Love at First Sight</a></h5>
+                            </div>
+                            <div class="product__sidebar__view__item set-bg" data-setbg="https://occ-0-987-2433.1.nflxso.net/dnm/api/v6/6gmvu2hxdfnQ55LZZjyzYR4kzGk/AAAABRXtWP5qxMT0IWZzWqHSm1a5PIjonKZWiEfZV2_djVH5I0ZzD2dbsPRN7EgbUXPpjbhmkwbuFIfGJmvB6261mOHUO2VBWBplmLxYDhAAITnikjvsbaBBwRZ2Vet2Dgg6u9Sr.jpg?r=90a">
+                                <div class="ep">6.5 / 10</div>
+                                <div class="view"><i class="fa fa-eye"></i>20.372</div>
+                                <h5><a href="#">Paper Lives</a></h5>
+                            </div>
+                            <div class="product__sidebar__view__item set-bg" data-setbg="https://occ-0-987-2433.1.nflxso.net/dnm/api/v6/6gmvu2hxdfnQ55LZZjyzYR4kzGk/AAAABcHS8kjwk8boUEdZwpUwNQwyeeXxMs_TGl_D71yR8I7YTQJAjSStS-Gs2PNNknu_4mxYQMn4Xsv0O7YI6jLWVAmiv32IVz3rrjE.jpg?r=a06">
+                                <div class="ep">8 / 10</div>
+                                <div class="view"><i class="fa fa-eye"></i>53.817</div>
+                                <h5><a href="#">Top Gun</a></h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Anime Section End -->
+
+        <!-- Footer Section Begin -->
+        <footer class="footer">
+            <div class="page-up">
+                <a href="#" id="scrollToTopButton"><span class="arrow_carrot-up"></span></a>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="footer__logo">
+                        
+                            <a href="#">MyCima</a>
+                            
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="footer__nav">
+                            <ul>
+                                <li class="active"><a href="#">Homepage</a></li>
+                                <li><a href="#">Categories</a></li>
+                                <li><a href="#">Our Blog</a></li>
+                                <li><a href="#">Contacts</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <p>Copyright &copy; All rights reserved 2023</p>
+
+                      </div>
+                  </div>
+              </div>
+          </footer>
+          <!-- Footer Section End -->
+
+          <!-- Search model Begin -->
+          <div class="search-model">
+            <div class="h-100 d-flex align-items-center justify-content-center">
+                <div class="search-close-switch"><i class="icon_close"></i></div>
+                <form class="search-model-form">
+                    <input type="text" id="search-input" placeholder="Search here.....">
+                </form>
+            </div>
+        </div>
+        <!-- Search model end -->
+
+        <!-- SCRIPT -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+		<script src="https://cdn.usebootstrap.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+		
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.10/jquery.slicknav.js"></script>
+		<script type="text/javascript">"use strict";(function($){$(window).on("load",function(){$(".loader").fadeOut();$("#preloder").delay(200).fadeOut("slow");$(".filter__controls li").on("click",function(){$(".filter__controls li").removeClass("active");$(this).addClass("active")});if($(".filter__gallery").length>0){var containerEl=document.querySelector(".filter__gallery");var mixer=mixitup(containerEl)}});$(".set-bg").each(function(){var bg=$(this).data("setbg");$(this).css("background-image","url("+bg+")")});$(".search-switch").on("click",function(){$(".search-model").fadeIn(400)});$(".search-close-switch").on("click",function(){$(".search-model").fadeOut(400,function(){$("#search-input").val("")})});$(".mobile-menu").slicknav({prependTo:"#mobile-menu-wrap",allowParentLinks:!0});$("#scrollToTopButton").click(function(){$("html, body").animate({scrollTop:0},"slow");return !1})})(jQuery)</script>
+
+    </body>
+
+</html>

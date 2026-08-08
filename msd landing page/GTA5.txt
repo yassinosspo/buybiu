@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css" integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay" crossorigin="anonymous">
+	<link href="https://db.onlinewebfonts.com/c/059288033e0f23aa4c5b19f0965ccc0d?family=Gotham+Pro+Medium+Regular" rel="stylesheet" type="text/css"/>
+	<link href="https://db.onlinewebfonts.com/c/323b7229abd327d428021a6d49a7413d?family=Gotham+Pro+Light+Regular" rel="stylesheet" type="text/css"/>
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+	<title>Grand Thief V5 - GTA 5</title>
+	
+	<!-- DIR LOCKER HNA -->
+	
+
+	
+	<!-- DIR LOCKER HNA -->
+		
+</head>
+<body>
+
+	<style type="text/css">
+		html{position:relative;min-height:100vh;width:100%}body{margin:0 auto;font-family:"Gotham Pro Medium Regular",sans-serif;background:url(https://tinyurl.com/yqjhmqev);background-color:#242424;background-repeat:no-repeat;background-position:center;background-size:cover;-webkit-background-size:100% 100%;background-size:cover;font-weight:400;width:100%;height:100%;position:relative;min-height:100vh;font-weight:900}::-webkit-scrollbar{display:none}ul{padding:0;margin:0}a{color:#353431}*{padding:0;margin:0;outline:0;box-sizing:border-box}li{list-style:none}a:focus,a:hover,a{text-decoration:none!important;color:white}
+		
+		.buttons_list {display: flex;margin-top: 37px;}
+		.buttons_list button{background:0;outline:0;border:0;display:block;margin:0 auto}
+		.buttons_list li{width:300px;height:45px;display:flex;justify-content:center;align-items:center;background:rgb(156,0,255);background:-moz-linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);background:-webkit-linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);background:linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);border-radius:26px;-webkit-border-radius:26px;-moz-border-radius:26px;-ms-border-radius:26px;-o-border-radius:26px;text-transform:uppercase;color:#fff;font-weight:700;font-size:16px}.buttons_list button:nth-last-child(1) {margin: 0;}
+		.buttons_list li:hover{background:0;border:3px solid #a214ff;color:#a214ff}.hid{display:none}
+		@media (min-width:0px) and (max-width:320px){.buttons_list li{width:250px;height:42px;font-size:12px}}@media (min-width:768px){.buttons_list li{width:200px;height:52px}.buttons_list button{margin:0;margin-right:29px}.hid{display:block}}
+		
+		.full .nameSectionBlock{margin-bottom:10px}.full{margin:0}.nameSectionBlock{display:flex;width:100%;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:83px}.nameSectionBlock .name{color:#fff;font-weight:900;font-size:24px;width:100%;display:flex;text-align:center;justify-content:center;text-transform:uppercase}.nameSectionBlock .break{height:10px;width:73px;margin-top:5px;background:rgb(156,0,255);background:-moz-linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);background:-webkit-linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);background:linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%)}
+		
+		.custom-navbar{top:0;left:0;padding:10px 20px;z-index:9999}
+		.custom-navbar .navbar-brand{position:absolute;background-size:cover;width:45%;display:inline-block;margin-top:5px}
+		.custom-navbar .navbar-toggle{position:relative;float:right;font-size:23px;margin-top:6px;transform:rotatey(180deg);z-index:3}.custom-navbar .navbar-toggle .menu-bar span{height:2.5px;width:25px;background:#fff;margin:6px 0;display:block;border-radius:50px}.custom-navbar .navbar-toggle .menu-bar span:first-of-type{width:20px;animation:firstbar .5s ease 0s 1 normal forwards paused}.custom-navbar .navbar-toggle .menu-bar span:nth-of-type(2){width:25px;animation:secondbar .5s ease .2s 1 normal forwards paused}.custom-navbar .navbar-toggle .menu-bar span:nth-of-type(3){width:15px;animation:thirdbar .5s ease .4s 1 normal forwards paused}@media (min-width:768px){.custom-navbar{padding:10px 140px}.custom-navbar .navbar-brand{width:20%}}
+		
+		.header{width:100%;position:relative;overflow-x:hidden;display:block}.header .serverInfo{position:relative;width:100%;position:relative;margin-top:230px}.header .serverInfo .nameServer{font-size:14px;color:#fff;letter-spacing:6px;display:flex;align-items:center}.header .serverInfo .nameServer .line{height:3px;margin-left:22px;width:299px;background:rgb(156,0,255);background:-moz-linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);background:-webkit-linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);background:linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%)}.header .serverInfo .titleBox .title{color:#fff;font-weight:900;font-size:40px;margin-top:20px;position:relative;z-index:1;letter-spacing:1px}.header .serverInfo .titleBox{position:relative;margin-top:-20px}.header .serverInfo .titleBox .title span{color:#b825ff}.header .serverInfo .titleBox .bg{width:300px;height:27px;position:absolute;background:#b825ff;left:0;top:20px;z-index:0}.header .serverInfo .desc{font-family: 'Gotham Pro Light Regular', sans-serif;padding:0;margin:0;font-size:14px;line-height:22px;color:#ba90e4;margin-top:25px}
+		.header .serverInfo .picture{position:absolute;width:120%;top:-180px;left:30px;opacity:80%;z-index:-500}
+		@media (min-width:0px) and (max-width:320px){.header .serverInfo{margin-top:180px}.header .serverInfo .picture{width:120%;top:-150px;left:30px}.header .serverInfo .nameServer .line{width:100px}.header .serverInfo .nameServer{font-size:12px;letter-spacing:3px}}@media (min-width:425px) and (max-width:767px){.header .serverInfo{margin-top:250px}.header .serverInfo .picture{width:100%;top:-190px;left:60px}}@media (min-width:768px){.header .serverInfo{margin-top:80px}.header .serverInfo .picture{width:65%;left:450px;top:-30px;right:0;opacity:100%;z-index:5555}}@media (min-width:768px) and (max-width:1024px){.header .container{position:relative;margin:0 50px}}@media (min-width:1024px){.header .serverInfo .picture{width:55%}}
+		
+		.about{position:relative;margin-top:100px;margin-top:80px}.about p{font-family: 'Gotham Pro Light Regular', sans-serif;color:#cdcdcd;padding:0 10px;line-height:20px;margin-bottom:60px}.midpic{display:block;margin:0 auto;width:100%}
+		@media (min-width:768px){.about p{text-align:center}.midpic{width:45%}}
+		@media (min-width:1024px){.about p{padding:0 30px;text-align:right;margin-top:20px}.midpic{display:inline-block;margin:0;width:60%;padding:0;margin-top:-30px;margin-left:40px}}
+		
+		
+		.how_to_play{width:100%;margin-top:80px;overflow:hidden;display:block}.how_to_play .stepBlock{position:relative;width:100%}.how_to_play .stepBlock img{width:100%}.how_to_play .stepBlock .step_picture{position:absolute;left:0}.how_to_play .stepBlock .titleStep{width:100%;text-align:center;color:#fff;font-weight:900;font-size:18px;position:relative;z-index:1;text-transform:uppercase;line-height:24px;margin-top:36px}.how_to_play .stepBlock .descStep{font-family: 'Gotham Pro Light Regular', sans-serif;width:100%;text-align:center;color:#fff;font-size:12px;position:relative;z-index:1;text-transform:uppercase;line-height:14px;margin-top:10px;padding:0 20px}.how_to_play .oneStep .descStep{margin-left:-10px}.how_to_play .oneStep .titleStep{margin-left:-20px}.how_to_play .oneStep .footerStep .step_btn{margin-left:40px}.how_to_play .thereStep .descStep{margin-left:10px}.how_to_play .thereStep .titleStep{margin-left:20px}.how_to_play .thereStep .footerStep .step_btn{margin-right:30px}.how_to_play .stepBlock .footerStep{width:100%;display:flex;justify-content:center;margin-top:22px;position:relative;z-index:1}
+		.how_to_play .stepBlock .footerStep .step_btn {
+		text-transform: uppercase;
+		color: #ffffff;
+		font-size: 14px;
+		font-weight: 900;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		width: 209px;
+		height: 46px;
+		background: #2f015e url(https://i.postimg.cc/HW4hnWmK/bg-btn-step.png);
+		}
+		@media (min-width:435px) and (max-width:767px){.how_to_play .stepBlock{margin-bottom:100px}}@media (min-width:768px) and (max-width:1220px){.why_we .picture img{width:100%}.how_to_play .stepBlock{margin:0;padding-bottom:20px}.how_to_play .oneStep .titleStep,.how_to_play .oneStep .descStep,.how_to_play .oneStep .footerStep .step_btn,.how_to_play .thereStep .titleStep,.how_to_play .thereStep .descStep,.how_to_play .thereStep .footerStep .step_btn{margin-left:0;margin-right:0}.how_to_play .thereStep .titleStep{margin-left:15px}}@media (min-width:0) and (max-width:768px){.how_to_play .stepBlock{padding-bottom:130px}.how_to_play .thereStep{margin-top:-50px}.how_to_play .oneStep{margin-top:30px}.how_to_play .stepBlock .descStep{line-height:20px;margin-top:50px;padding:0 70px}}
+		
+		
+		.enjoy{position:relative;margin-top:70px}
+		.enjoy .enjoy-img {
+		position:relative;
+		background-image:url("https://i.postimg.cc/wTkMZWKM/gtaM.jpgM");
+		background-size:cover;height:280px;width:100%;display:inline-block;border-radius:60px;
+		}
+		.enjoy p{font-family: 'Gotham Pro Light Regular', sans-serif;color:#cdcdcd;padding:15px 10px;line-height:20px}
+		@media (max-width:768px){.enjoy .buttons_list{display:block;margin:0 auto}.enjoy .buttons_list button{margin:10px auto}}
+		@media (min-width:768px){.enjoy .buttons_list{margin:30px 70px}.enjoy .buttons_list button{display:block;margin:0 auto}}
+		
+		footer{background:#080010;padding:30px 0;margin-top:40px;color:#a1a1a1;font-size:.9rem}footer .top_line{height:8px;width:100%;top:0;background:rgb(156,0,255);background:-moz-linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);background:-webkit-linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%);background:linear-gradient(90deg,rgba(156,0,255,1) 0%,rgba(227,0,235,1) 100%)}footer img{width:50%;display:block;margin:10px auto;opacity:90%}@media (min-width:768px){footer img{width:25%;display:inline-block}}
+	</style>
+
+	<!-- NAVBAR  -->
+	<div class="custom-navbar" >
+		<div id="navIconBar" class="navbar-toggle" >
+			<div class="menu-bar" >
+				<span class="bar" ></span>
+				<span class="bar" ></span>
+				<span class="bar" ></span>
+			</div>
+			
+			<div id="closebar"  class="close-bar hidden" >
+				<span class="cls-bar" ></span>
+				<span class="cls-bar" ></span>
+			</div>
+		</div>
+		<img src="https://i.postimg.cc/nLBGjMvD/logo.png"  class="navbar-brand" >
+	</div>
+
+	<!-- HEADER  -->
+	<section class="header">
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-12 col-md-12 serverInfo">
+					<img src="https://i.postimg.cc/Jn7HrhKm/picture-header.png" class="picture" alt="">
+					<div class="nameServer">Grand Theft Auto V5<div class="line"></div></div>
+					<div class="titleBox">
+						<div class="title">GTA 5 MOBILE <br> <span>Play GTA Online</span> </div>
+						<div class="bg"></div>
+					</div>
+					<div class="desc col-lg-5 col-md-5">
+						Grand Theft Auto 5 (GTA 5) is an action adventure game with simulator elements, fully adapted for mobile devices on Android. 
+					</div>
+					<ul class="buttons_list">
+					
+					
+							<!-- CPA - ONCLICK BUTTON -->		
+						<button onclick="_oy()"><a href="#" class="btn_link"><li>Download APK</li></a></button>
+						<button onclick="_oy()"><a href="#" class="btn_link hid"><li>Download IOS</li></a></button>
+					
+					
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+	
+	<!-- ABOUT  -->
+	<section class="about">
+		<div class="container">
+			<div class="row">
+				<div class="nameSectionBlock">
+					<div class="name">About this game</div>
+					<div class="break"></div>
+				</div>
+				<div class="col-lg-6" >
+					<p>Grand Theft Auto 5 (GTA 5) is an amazing action adventure game with simulator elements, fully adapted for mobile devices on Android. Open World style game gives users complete freedom of action. You can complete certain missions or simply explore a vivid virtual world that lives by its own laws.</p>
+				</div>
+				<div class="col-lg-6" >
+					<img src="https://i.postimg.cc/ZKm0wGMX/picture-why.png" class="midpic"   alt="">
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- HOW TO PLAY  -->
+	<section class="how_to_play">
+		<div class="container">
+			<div class="row">
+				<div class="nameSectionBlock">
+					<div class="name">GTA 5 FEATURES</div>
+					<div class="break"></div>
+				</div>
+				
+				<div class="col-lg-4 col-md-4 stepBlock oneStep">
+					<img src="https://i.postimg.cc/y8QdYk8z/step-one.png" alt="" class="step_picture">
+					<div class="titleStep">Stunning <br> Visuals</div>
+					<div class="descStep">Enhanced levels of fidelity and performance with new graphics modes featuring up to 4K resolution, up to 60 frames per second...</div>
+					<div class="footerStep">
+						<a href="#enjoy" class="step_btn">Read More</a>
+					</div>
+				</div>
+				
+				<div class="col-lg-4 col-md-4 stepBlock twoStep">
+					<img src="https://i.postimg.cc/43Y3KsYH/step-two.png" alt="" class="step_picture">
+					<div class="titleStep">New Menu <br>Design</div>
+					<div class="descStep">Immediately access everything GTA Online has to offer right from the main menu. including the latest and most popular updates.</div>
+					<div class="footerStep">
+						<a href="#enjoy" id="Des" class="step_btn">Read More</a>
+					</div>
+				</div>
+				
+				<div class="col-lg-4 col-md-4 stepBlock thereStep">
+					<img src="https://i.postimg.cc/135XQpPH/step-there.png" alt="" class="step_picture">
+					<div class="titleStep">Exclusive New <br>Content</div>
+					<div class="descStep">Step into Hao’s Special Works at the Los Santos Car Meet, featuring elite new upgrades and exclusive modifications.</div>
+					<div class="footerStep">
+						<a href="#enjoy" id="Con" class="step_btn">Read More</a>
+					</div>					
+				</div>
+				
+			</div>
+		</div>
+	</section>
+	
+	<!-- ENJOY  -->
+	<section id="enjoy"  class="enjoy">
+		<div class="container">
+			<div class="row">
+				<div class="nameSectionBlock">
+					<div class="name">Who will enjoy playing GTA 5 Mobile the most?</div>
+					<div class="break"></div>
+				</div>
+				<div class="col-md-6" >
+					<div class="enjoy-img" ></div>
+				</div>
+				<div class="col-md-6" >
+					<p>Gamers who are familiar and experienced with older GTA versions like GTA IV know the working of the storyline throughout the gameplay. The objective of the game career is based on numerous numbers of missions that also act as a backbone for the whole storyline. These missions must be completed in a sequence to further advance in the storyline. It sounds simple and easy, but it is way tougher than it seems. Players have to face various dynamic encounters between the missions.</p>
+				</div>
+				<div class="col-md-12" >
+				<ul class="buttons_list">
+								
+								
+							<!-- CPA - ONCLICK BUTTON -->		
+						<button onclick="_oy()"><a href="#" class="btn_link"><li>Download APK</li></a></button>
+						<button onclick="_oy()"><a href="#" class="btn_link hid"><li>Download IOS</li></a></button>
+					
+				
+				
+				</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+		
+	<!-- FOOTER  -->	
+	<footer>
+		<div class="top_line"></div>
+		<div class="container container-md" >
+		<div class="logo">
+			<img  width="50%"  src="https://i.postimg.cc/Y2Yhfrb1/logo-footer1.png" alt="">
+		</div>
+		<div class="container" >
+			<div class="row" >
+				<div class="col-6" >
+					<div class="mb-2" >About Game</div>
+					<div class="mb-2" >GTA mobile</div>
+					<div class="mb-2" >Free download</div>
+				</div>
+				<div class="col-6" >
+					<div class="mb-2" >Privacy Policy</div>
+					<div class="mb-2" >Help</div>
+					<div class="mb-2" >News</div>
+				</div>
+			</div>
+			<hr>
+			<center style="font-family: 'Gotham Pro Light Regular', sans-serif;" >&copy; 2023 GTA 5 EC Inc.</center>
+		</div>
+	</footer>
+		
+		<!-- SCRIPTS  -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+	<script src="https://cdn.usebootstrap.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
+	
+</body>
+</html>

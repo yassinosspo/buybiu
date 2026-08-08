@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Monopoly Go! Cards</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    
+
+    <!-- LOCKER HERE -->
+
+
+    <!-- LOCKER HERE -->
+
+</head>
+<body>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@500&display=swap');
+        body {background-color: #e0e0e0;padding: 20px;font-family: "Rubik", sans-serif;background-image: url("https://www9.0zz0.com/2023/11/21/22/635100015.jpg");background-repeat: no-repeat;background-size: cover;background-attachment: fixed;}
+        main {margin: 0 auto;max-width:600px;padding: 25px;background: #fff;border-radius: 10px;box-shadow: -1px 2px 11px 0px rgba(0, 0, 0, .2);}main header {text-align: center;}main header img {width: 230px;}h1 {font-size: 1.3rem;margin: 5px 0;font-weight: bold;}p {color: #777;font-size: .9rem;margin: 0;}section img {width: 100%;}
+        section .item {position: relative;}section .item .get {position: absolute;top: 19px;right: 19px;background-color: red;color: #fff;padding: 2px 6px;text-transform: uppercase;font-size: .7rem;border-radius: 6px;}
+        
+        section {text-align: center;margin-top: 20px;}
+        section .item {display: inline-block;width: 49%;padding: 10px;}
+        .perv-img {width: 90px;}
+        .code {background-color: #eeeeee;display: inline-block;margin: 20px 0;padding: 5px 20px;border-radius: 5px;border: 1px solid #cecece;}
+        .btn-lock button {all: unset; background-color: #00a4ff;color: #fff;padding: 9px 35px;border-radius: 4px; animation: zoom-in-zoom-out 1.5s ease infinite;}
+        
+        @media only screen and (min-width: 500px) {
+            section .item {width: 32%;}
+        }
+
+        .foo {text-align: center;font-size: .9rem;margin-top: 15px;}
+        .reg {width: 1px;height: 10px;background-color: #969696;margin: 0 9px;}
+        .stas div {display: inline-block;}
+        .stas div span {color: #0ae1a3;}
+
+        @keyframes zoom-in-zoom-out {
+            0% {transform: scale(1, 1);}
+            50% {transform: scale(1.1, 1.1);}
+            100% {transform: scale(1, 1);}
+        }
+
+        .covers {position: fixed;background: rgba(0, 0, 0, .7);width: 100%;top: 0;left: 0;bottom: 0;right: 0;padding: 20px;overflow: scroll;z-index:9999999;color: #000;}.locker {max-width: 500px;background-color: #fff;margin: 5px auto;text-align: center;border-radius: 15px;}.locker img {border-radius:15px 15px 0 0;}.locker .body {padding: 5px 20px 20px 20px;}.locker .body p {font-size: 1rem;color: #464646;margin: 0;}.covers h2 {margin: 10px 0 5px 0;font-size: 1.3rem;}.offers {padding:10px 0;}.locker .offer {position: relative;display: flex;background-color: #088395;padding: 10px;border-radius: 4px;margin: 13px 0;text-align: left;align-items: center;}.locker .offer .easy {position: absolute;right: 15px;top: -16px;background-color: #FFBB5C;display: none;font-size: .9rem;padding: 2px 12px;border-radius: 5px;}.locker a {color: #fff;text-decoration: none;}.locker a:first-child .offer .easy {display: block;}.num div {width: 25px;height: 25px;border-radius: 50%;display: flex;justify-content: center;align-items: center;background-color: #fff;color: #000;font-size: .8rem;font-weight: bold;}.offer .text {padding-left: 12px;}.time-c {font-size:.8rem;margin-top:2px;color:#ddd;}.time-c i {margin-right:5px;}.href,.href:hover {color: #fff;text-decoration: none;}
+
+
+
+    </style>
+    <main>
+        <header>
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7gyQiBwvtJhyDfNN7dtk6sGC3zMtTea9zoNUVpEePrZKqA453hHhJqMBIhScQTwWEn5EBietv5V1CVg9WmPmlklkFP7iQordiW-d_Fg8nwGwXg3rBGkAoe8CR2kCZXNdXys8nqErzDAXgyvRg1vH9aj2ZxUAYLrLmKe7JGTLDtwz5SNNZy9kjw0Us4_v3/s320/266282561-ec7bf818-b7a1-41b7-9c9a-b64c2af1f90c.png">
+            <h1>Free Monopoly Go Cards</h1>
+            <p>CHOOSE YOUR CARD </p>
+        </header>
+        <section id="section-1" >
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidP3SLHwpkXkBOKKVM3TY7YoF_TahwsOBsIqdT-0j0oZvM5CCW-HNupLEpTzHmwMjCA9dsKdMCjymrXfquS9g8KLSIhYQMG9GgSRrVNv-5POpS5Qww7RkDj2y0IiTgfrt9jhY0fzA5wiJwEB9vnTYC0l2X4CmwdgUqWyHzRjQLLbsR1-u4ucF_sUf6J3U/s320/265846913-492c7da5-0884-4256-8eaf-85e4dd4fbcfb.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhl24tNErNfLYCf9qgY33bE1AFnP6pBOryFlk7QeEoo3wRyMej276G0yD8IHN4ugKt-7nzdHsn3ch4F8slkZZ4ltUBHC0B1DD0xQGD95n2xg4zy5a0r5iKWLZOGgBPmrQ_5Xwl44Jf-PuGH3_fvxBAejIoJ5rhrqAWSYU0VfAJvcP59NFowQlj3B7Z00_Q/s320/265846915-f3e7ab1b-c381-46b2-8bad-2eb3601da8cd.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxa6lvPE_1ElOLkQFN7tO8wkHd_j3pSp42ykXNzwnUj63C5GjkqB33XREzRgfqqvGEjOCOI_xPxEtDTPNiuoP8U5sHFWZuIoFAeN9LvKHDizG2kAeWruYtLEBeTbgCLGRvjc4Wiroa2aC2Q0s78wpCOLtdSnq9gti2PZauz10AhE59ppImrez56fePFuI/s320/265846916-9f068d71-7fe4-4f9e-a0aa-16b48dceadb1.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicQCz4CB3WQBHEve7-v16Q2dFiYw_1seaPIS3jt3NgZT4N0ua9dhF2JwOiYD4WAUW1Yk-K3_pGghrtQUkXnKf4ETZ3DgT2o5AAfKA5sHqxWBdEVk0Gxu1hLob0hNaVwu3_1MJOYSaRJaXOGwY5xpoPcX7zzTGzHgzHWWWt1OiZTo4b6unbDCPsbM_T5LI/s320/265846917-f5c30f0d-fe0c-4864-b1df-1e90fbb1a553.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTg1CJ71HpeAJyioJG7-hczqA_lqYvRL1f_WgQgQSQ7N8IsCFk2k2L0vydmhybOmT5b6oN1iQwQhciTsNwLRHzedUOP6cIduINjYiRv9-Goga_u71PDE6uoUmDkSAVu9AbsUUoM_cvs7_QAGpg3ERr2qECvk7syWgsHCohFqObdoZyvq0WOi-HguSMYkU/s320/265846918-6456c1da-9d49-4234-8572-a83db7743556.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhM_fSl5PZ-V4FfUU19sXQlHXwKFHbr_HDMjgm7IlGvijKPRJj-MkRV6vkbpLmwBfYwaOx5KnSOnXIq1aDLu8dw5iRA68DQRWgueUUC3hWZN1uQdbpdBaGJkjQDsPcAwkl_MWgL8RK0z1DFDqe5F6NWBGrZiW4e19tlF_8ksJj8D6IZpCTxVOva9D-KF20/s320/265846922-642294c0-50c4-439e-90ce-42da26ae9d83.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjEpchDO5oz6BsTBqysXQMXlu0szz_UOG6yLKbDn9i5IVB-ajHxYZB67yeHGrtmn5_12FgG-rRyQ8-ZgES9hSiV8bvFSkewbngd5MFRrbf-1a02eKAH8BrLyY6QfksP7L9OarsMUmelyeI8VlPgBGfBCOnvmaqRYIhOYyQ6R-zkaUl629oVMdTztR5v7Bk/s320/265846923-2f25b419-d7ba-4002-8f51-da993bdbe86a.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWTRwFdoYmUDVhH2JD0Ebai6QU9u2qgHqV-9V90Qh-Prp13AMjJJuW5QNEgKb5_SSnocEN0D6H6t-E0-Rm-C9LRWBcP3j2pWseYNCFd9dZqHEJOme4t_KoAWAwsME2e80NEVPsHYKayz1hWUGzV5h1GbYVrgyJmpTl9kVxE9Jgcb0nMfn_QBTW34a1pqQ/s320/265846925-e5974c19-1b81-4a84-ab61-86605cf5131f.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVnrOP6LkBiBwBQFNl-eBxt8WH0p7iv6YAxh6sGgiLD4bZ6ingooCZoUjaqpvohdj9c8ac3EFnPBdqi8ovNs5PBysQXAiW7mF_gVAU0MCP8chJo2J0zTzg5H6XCcMFX5ixiYB5u_j0WpL8SK2NdpqDUEqxqo6DrROw5HGatd-afF8FHoaklbY0phWPxRk/s320/265846926-44606c56-afb1-4c2b-861e-8bef0a167e87.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkXfmPZT8J7m5N7uZp_uIoGullYLhd7vTiIWf-KKPKhfGc1aDI5nlXKjBM2Kp8P1hI6nD4PSn4dvNNzzLj3MeAmgf6SmjrLP1ZmhBhjIvQf3M0oOnZHr-vrD0FnCIF2zwKLFtjGIIfYumvkS_oB1ZCPadWqG-VWZtaA_zDhNB0cAduXV3u-SyRnDN8ot4/s320/265846929-c23ce6a3-53a9-4ba2-8d99-506d1fc77ca7.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFKb6Ga6ipo1_dyM8on-XQYL4BX4M3QyBNOJSiRrSeR5_YLNIvIeLX_SS2cMMVElvbfsJv3Wz6A0aAwEi4HOI0rqrIZXLyCApuem2hM9ZkBq8o0t8iAiI6fenhFhg3cCksqyvbhV47eB9NPYUhVWL6J7wZP7YMiMMVMe8tJXAVuSncrIWS9ZzprT9OxRg/s320/265849897-3a01ce99-4efb-4387-9dff-9800e243c772.png">
+                <div class="get">free</div>
+            </div>
+            <div class="item">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmcXEsxJoAr34daYLYY5TTIx6nl4gkryriZRLlxxiEfa3ceLGBMB-upGqKf5sA-N5kH9AGtZO7oOOE8xhlKsgLFfkskd8fmJdKm9bFoBh1idzOUO-9DpJp5sk55JfDOzjSoy8FXlM_9mrhNBNoBDBCzfD8FyRqlJwsLclGR_yri2nNm0BD8nsUCkKVfIM/s320/265849899-89bc74b5-65cb-4a92-b915-f3db38716708.png">
+                <div class="get">free</div>
+            </div>
+        </section>
+        <section id="section-2" class="d-none">
+            <img class="perv-img" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmcXEsxJoAr34daYLYY5TTIx6nl4gkryriZRLlxxiEfa3ceLGBMB-upGqKf5sA-N5kH9AGtZO7oOOE8xhlKsgLFfkskd8fmJdKm9bFoBh1idzOUO-9DpJp5sk55JfDOzjSoy8FXlM_9mrhNBNoBDBCzfD8FyRqlJwsLclGR_yri2nNm0BD8nsUCkKVfIM/s320/265849899-89bc74b5-65cb-4a92-b915-f3db38716708.png">
+            <div><div class="code">s.scope.ly/<span id="code">ghs*****</span></div></div>
+            <div class="btn-lock">
+                <button class="btn-down d-none" >Unlock Last Code</button>
+            </div>
+            <br>
+        </section>
+        <div class="foo">
+            <div class="stas">
+                <div>Server Status: <span>Online</span></div>
+                <div class="reg"></div>
+                <div>Online Users: <span id="online">288</span></div>
+            </div>
+            <p style="font-size: .8rem;margin-top: 15px;">Copyright &copy; Free Monopoly Go Cards. Use of this site constitutes acceptance of our Terms of service and Privacy Policy. All Rights Reserved.</p>
+        </div>
+    </main>
+
+
+    <div class="covers d-none" id="cover">
+        <div class="locker animate_animated animate_fadeInDown">
+            <div class="header"><img src="https://img6.fresherslive.com/latestnews/2023/11/how-to-get-good-memories-golden-sticker-in-monopoly-go-656561b3c3e6b87186928-1200.webp" class="w-100"></div>
+            <div class="body">
+                <h2><b>Last Step</b></h2>
+                <p>Just complete an Offer Down below, this page will the automatically unlock and your Rolls will be ready to claim.</p>
+                <div class="offers">
+                    
+                </div>
+               <div><b>NOTE : </b> Complete 1 more offer to continue</div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" data-item="AVvXsEhan_wwC6gDJsLWF7E6ybXGUOkZ_l6f0JlVF_qlYOjh9sICoi-HiwgmnHNMj293thfB7VjAyiVsWYEdeiI4Di_GIsNbFHuCz5o3TfaCQIcMwVD4gxDColS2G-kqjRGOEk03cvMVzWOba0ldzpdv4KPAtM2wkA9MzfVy_Gmb0Z7LpAbXxR2exkGWOLuuU0E"></script>
+    <script>
+
+        $(".btn-down").on("click", function(){
+            // $("#cover").removeClass("d-none")
+            // YOUR OPEN LOCKER Here 
+             CPABuildLock();
+        });
+
+        function makeid(length) {
+            let result = '';
+            const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+            const charactersLength = characters.length;
+            let counter = 0;
+            while (counter < length) {
+                result += characters.charAt(Math.floor(Math.random() * charactersLength));
+                counter += 1;
+            }
+            return result;
+        }
+
+        function randomIntFromInterval(min, max) { // min and max included 
+            return Math.floor(Math.random() * (max - min + 1) + min)
+        }
+
+        function randomItem(){
+            var item = $("#code");
+            const id = setInterval(frame, 80);
+            let width = 0;
+            function frame() {
+                if (width == 40) {
+                    clearInterval(id);
+                    var txt = makeid(4) + "*******";
+                    item.text(txt);
+                    $(".btn-down").removeClass("d-none");
+                } else {
+                    width++;
+                    item.text(makeid(10));
+                }
+            }
+        }
+
+        $(".item").on("click", function(){
+            var el = $(this);
+            var img = el.find("img").attr('src');
+            $(".perv-img").attr("src", img);
+            $("#section-1").addClass("d-none");
+            $("#section-2").removeClass("d-none");
+            randomItem();
+        });
+
+
+        setInterval(function(){
+            var online = randomIntFromInterval(500, 600);
+            $("#online").text(online);
+        }, 2000);
+
+
+
+        function getRandomIntInclusive(min, max) {
+        min = Math.ceil(min);
+        max = Math.floor(max);
+        return Math.floor(Math.random() * (max - min + 1) + min); // The maximum is inclusive and the minimum is inclusive
+    }
+    </script>
+</body>
+</html>
